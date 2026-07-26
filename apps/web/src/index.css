@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pulse-50: #eff6ff;
+  --color-pulse-100: #dbeafe;
+  --color-pulse-200: #bfdbfe;
+  --color-pulse-300: #93c5fd;
+  --color-pulse-400: #60a5fa;
+  --color-pulse-500: #3b82f6;
+  --color-pulse-600: #2563eb;
+  --color-pulse-700: #1d4ed8;
+  --color-pulse-800: #1e40af;
+  --color-pulse-900: #1e3a8a;
+}
+
+@layer base {
+  body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}

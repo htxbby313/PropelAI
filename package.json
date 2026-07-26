@@ -1,0 +1,23 @@
+{
+  "name": "prop-pulse",
+  "version": "1.0.0",
+  "description": "Prop Pulse property management operations platform",
+  "main": "index.js",
+  "scripts": {
+    "install:all": "npm install && npm --prefix apps/api install && npm --prefix apps/web install",
+    "dev": "concurrently \"npm run dev:api\" \"npm run dev:web\"",
+    "dev:api": "node --env-file=.env apps/api/src/index.js",
+    "dev:web": "npm --prefix apps/web run dev",
+    "build": "npm --prefix apps/web run build",
+    "lint": "npm --prefix apps/web run lint",
+    "start": "node --env-file=.env apps/api/src/index.js",
+    "test": "npm --prefix apps/api test && npm run build && npm run lint"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "concurrently": "^10.0.3"
+  }
+}

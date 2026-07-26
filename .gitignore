@@ -1,0 +1,13 @@
+.env
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+apps/api/data/
+apps/api/api_output.log
+node_modules/
+apps/*/node_modules/
+apps/web/dist/
+*.log
+eslint-report.json
+
