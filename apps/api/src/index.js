@@ -1,4 +1,5 @@
 const express = require('express');
+const helmet = require('helmet');
 const cors = require('cors');
 const { setupDb } = require('./db');
 const setupRoutes = require('./routes');
@@ -6,6 +7,7 @@ const setupRoutes = require('./routes');
 async function createApp() {
   const app = express();
 
+  app.use(helmet());
   app.disable('x-powered-by');
   app.use(cors({
     origin: process.env.CORS_ORIGIN || false,
